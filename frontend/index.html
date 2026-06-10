@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🎮 糖果消消乐 - 关卡选择</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="levels-page">
+  <div class="app-container">
+    <header class="app-header">
+      <h1 class="game-title">🍬 糖果消消乐</h1>
+      <div class="header-actions">
+        <a href="records.html" class="btn btn-secondary">
+          <span>🏆</span> 战绩
+        </a>
+      </div>
+    </header>
+
+    <main class="levels-main">
+      <div class="stats-bar" id="statsBar">
+        <div class="stat-item">
+          <span class="stat-icon">⭐</span>
+          <span class="stat-label">总星数</span>
+          <span class="stat-value" id="totalStars">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon">🎯</span>
+          <span class="stat-label">已通关</span>
+          <span class="stat-value" id="clearedLevels">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon">🔒</span>
+          <span class="stat-label">已解锁</span>
+          <span class="stat-value" id="unlockedLevels">0/10</span>
+        </div>
+      </div>
+
+      <div class="levels-grid" id="levelsGrid">
+      </div>
+    </main>
+
+    <div class="loading-mask" id="loadingMask">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>加载中...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/levels.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🎮 糖果消消乐 - 战绩</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="records-page">
+  <div class="app-container">
+    <header class="app-header">
+      <a href="index.html" class="btn-back">
+        <span>←</span>
+      </a>
+      <h1 class="game-title">🏆 历史战绩</h1>
+      <div style="width:44px;"></div>
+    </header>
+
+    <main class="records-main">
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-box">
+          <div class="stat-icon-large">🎮</div>
+          <div class="stat-number" id="statGames">0</div>
+          <div class="stat-desc">总游戏次数</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-icon-large">💯</div>
+          <div class="stat-number" id="statScore">0</div>
+          <div class="stat-desc">累计分数</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-icon-large">⭐</div>
+          <div class="stat-number" id="statStars">0</div>
+          <div class="stat-desc">平均星数</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-icon-large">🏅</div>
+          <div class="stat-number" id="statHighest">0</div>
+          <div class="stat-desc">最高得分</div>
+        </div>
+      </div>
+
+      <div class="records-section">
+        <h3 class="section-title">📜 通关记录</h3>
+        <div class="records-list" id="recordsList">
+        </div>
+      </div>
+    </main>
+
+    <div class="loading-mask" id="loadingMask">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>加载中...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/records.js"></script>
+</body>
+</html>

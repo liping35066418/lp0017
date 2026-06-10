@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "新手入门",
+    "targetScore": 500,
+    "moves": 20,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow"],
+    "unlocked": true,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 2,
+    "name": "初露锋芒",
+    "targetScore": 800,
+    "moves": 22,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 3,
+    "name": "渐入佳境",
+    "targetScore": 1200,
+    "moves": 25,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 4,
+    "name": "高手进阶",
+    "targetScore": 1800,
+    "moves": 25,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 5,
+    "name": "限时挑战",
+    "targetScore": 1500,
+    "moves": 0,
+    "timeLimit": 60,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 6,
+    "name": "大师之路",
+    "targetScore": 2500,
+    "moves": 30,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 7,
+    "name": "极限闯关",
+    "targetScore": 3000,
+    "moves": 0,
+    "timeLimit": 90,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 8,
+    "name": "终极考验",
+    "targetScore": 4000,
+    "moves": 35,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 9,
+    "name": "传奇对决",
+    "targetScore": 5000,
+    "moves": 40,
+    "timeLimit": 0,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  },
+  {
+    "id": 10,
+    "name": "三消之王",
+    "targetScore": 6500,
+    "moves": 0,
+    "timeLimit": 120,
+    "gridSize": 8,
+    "elementTypes": ["red", "blue", "green", "yellow", "purple", "orange"],
+    "unlocked": false,
+    "stars": 0,
+    "bestScore": 0
+  }
+]

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🎮 糖果消消乐 - 游戏</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="game-page">
+  <div class="app-container">
+    <header class="game-header">
+      <button class="btn-back" id="btnBack">
+        <span>←</span>
+      </button>
+      <div class="level-info">
+        <h2 class="level-name" id="levelName">第1关</h2>
+        <p class="level-target" id="levelTarget">目标: 500分</p>
+      </div>
+      <button class="btn-restart" id="btnRestart" title="重新开始">
+        <span>🔄</span>
+      </button>
+    </header>
+
+    <div class="game-stats">
+      <div class="stat-card score-card">
+        <div class="stat-label">得分</div>
+        <div class="stat-value" id="scoreDisplay">0</div>
+      </div>
+      <div class="stat-card moves-card" id="movesCard">
+        <div class="stat-label">步数</div>
+        <div class="stat-value" id="movesDisplay">20</div>
+      </div>
+      <div class="stat-card time-card hidden" id="timeCard">
+        <div class="stat-label">时间</div>
+        <div class="stat-value" id="timeDisplay">60s</div>
+      </div>
+    </div>
+
+    <div class="progress-bar-container">
+      <div class="progress-label">
+        <span>目标进度</span>
+        <span id="progressText">0 / 500</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <div class="combo-display" id="comboDisplay">
+      <span id="comboText"></span>
+    </div>
+
+    <div class="game-board-wrapper">
+      <div class="game-board" id="gameBoard">
+      </div>
+      <div class="flash-overlay" id="flashOverlay"></div>
+    </div>
+
+    <div class="items-bar">
+      <div class="items-title">🎒 道具</div>
+      <div class="items-list" id="itemsList">
+      </div>
+    </div>
+
+    <div class="modal-mask hidden" id="modalMask">
+      <div class="modal-content" id="modalContent">
+      </div>
+    </div>
+
+    <div class="loading-mask" id="loadingMask">
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>加载中...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/game-client.js"></script>
+</body>
+</html>
